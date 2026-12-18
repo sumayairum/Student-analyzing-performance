@@ -1,14 +1,14 @@
-Student Performance Analyzer
+# Student Performance Analyzer
 
 A full-stack web application designed to manage student academic records, calculate academic performance, and visualize student results through an interactive dashboard.
 
-Project Overview
+## Project Overview
 
 The Student Performance Analyzer helps manage student records and analyze academic performance across multiple subjects. It provides automated grade calculation, pass/fail classification, performance summaries, and interactive data visualizations.
 
 The application combines a Python-based FastAPI backend with a responsive frontend and an SQLite database.
 
-Features
+## Features
 
 - Add, view, update, and delete student records.
 - Automatically calculate total marks and percentages.
@@ -21,31 +21,31 @@ Features
 - Sort student records by performance or name.
 - Validate marks before saving records.
 
-Technology Stack
+## Technology Stack
 
-Backend
+**Backend**
 - Python
 - FastAPI
 - SQLite
 - Pandas
 
-Frontend
+**Frontend**
 - HTML5
 - CSS3
 - JavaScript
 - Chart.js
 
-Tools
+**Tools**
 - Visual Studio Code
 - Git
 - GitHub
 
-Project Structure
+## Project Structure
 
-text
+```text
 student-performance-analyzer/
- 
- backend
+│
+├── backend/
 │   ├── main.py
 │   ├── api.py
 │   ├── database.py
@@ -64,34 +64,36 @@ student-performance-analyzer/
 └── .gitignore
 ```
 
- Installation and Setup
+## Installation and Setup
 
-1. Clone the repository
+### 1. Clone the repository
 
-bash
+```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
 cd student-performance-analyzer
+```
 
+### 2. Install dependencies
 
- 2. Install dependencies
-
-bash
+```bash
 pip install fastapi uvicorn pandas openpyxl matplotlib
+```
 
-
-3. Initialize the database
+### 3. Initialize the database
 
 If the database has not been created yet, run:
 
-bash
+```bash
 python -m backend.import_excel
+```
 
- 4. Start the backend
+### 4. Start the backend
 
-bash
+```bash
 python -m uvicorn backend.api:app --host 127.0.0.1 --port 8001 --reload
+```
 
-5. Open the frontend
+### 5. Open the frontend
 
 Open `frontend/index.html` using the VS Code Live Server extension.
 
@@ -103,20 +105,20 @@ API documentation:
 
 `http://127.0.0.1:8001/docs`
 
- Academic Purpose
+## Academic Purpose
 
 This project was developed as a practical full-stack development project to strengthen skills in Python programming, REST API development, database management, frontend development, and data visualization.
 
- Future Improvements
+## Future Improvements
 
 - User authentication and role-based access.
 - Student performance prediction using machine learning.
 - Exportable academic reports.
 - Advanced analytics and predictive dashboards.
 
- Author
+## Author
 
-Sumaya Irum
+**Sumaya Irum**
 
 Data Science Researcher | Machine Learning | Explainable & Fair AI
 
